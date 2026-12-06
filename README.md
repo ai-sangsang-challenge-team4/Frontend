@@ -23,20 +23,29 @@
 </p>
 
 <p>
-  <a href="https://www.teacherhub.co.kr"><strong>서비스</strong></a> ·
-  <a href="docs/readme/teacherhub-presentation.pdf">발표 자료 (PDF, 10쪽)</a> ·
-  <a href="https://github.com/ai-sangsang-challenge-team4/Backend">백엔드&nbsp;저장소</a>
+  <a href="https://www.teacherhub.co.kr"><strong>서비스 바로가기</strong></a> ·
+  <a href="docs/readme/teacherhub-presentation.pdf">발표 자료 (PDF, 10쪽)</a>
+</p>
+
+<p>
+  <a href="https://github.com/ai-sangsang-challenge-team4/Backend">Backend</a> ·
+  <a href="https://github.com/ai-sangsang-challenge-team4/AI">AI</a> ·
+  <a href="https://github.com/ai-sangsang-challenge-team4#04-team-teacher-hub">팀 소개</a>
 </p>
 
 </div>
 
-## 프로젝트 소개
+<br />
+
+## 01. 티처허브 소개
 
 학부모 문의에 개인정보나 위협·모욕 표현이 섞여 있으면 교사가 내용을 파악하고 답변을 준비하는 데 부담이 커집니다.
 
 현직 교사 4명과의 인터뷰와 10명 대상 설문·프로토타입 평가를 진행했습니다. 교사 피드백을 반영해 위험도가 높은 문의에는 핵심 요청을 담은 완충 요약을 먼저 보여 주고, 필요한 경우 교사가 원문을 열어볼 수 있게 했습니다.
 
-## 주요 기능
+<br />
+
+## 02. 주요 기능
 
 | 역할 | 주요 화면 | 기능 |
 | --- | --- | --- |
@@ -44,7 +53,9 @@
 | **교사** | 받은 메시지 · 대응 가이드 · 관리자 공유 | 위험 요소와 판단 근거 확인, 위험도별 AI 초안 또는 공식 템플릿 활용, 긴급 문의 공유 및 재검토 요청 |
 | **관리자** | 공유받은 문의 · 긴급 재검토 | 공유 자료와 처리 이력 확인, 검토 진행·완료 기록, 긴급 위험도 하향 요청 승인 또는 거부 |
 
-## 주요 화면
+<br />
+
+## 03. 주요 화면
 
 | 학부모 · 문의 상세 | 교사 · 받은 메시지 |
 | :---: | :---: |
@@ -52,7 +63,9 @@
 
 관리자 화면과 위험 분석 흐름은 [발표 자료](docs/readme/teacherhub-presentation.pdf)에서 볼 수 있습니다.
 
-## 프론트엔드 구조
+<br />
+
+## 04. System Architecture
 
 React Router가 학부모·교사·관리자 화면의 접근을 역할별로 제어합니다. 인증·문의·관리자 검토는 환경 변수에 따라 Mock 또는 HTTP 어댑터를 사용합니다.
 
@@ -78,7 +91,9 @@ tests/                # Playwright 테스트와 예시 데이터
 docs/                 # 개발 문서, 발표 자료와 화면 캡처
 ```
 
-## 시작하기
+<br />
+
+## 05. 시작하기
 
 ### Mock 모드
 
@@ -115,7 +130,9 @@ VITE_ESCALATION_API=http
 
 Playwright 테스트를 처음 실행할 때는 `npx playwright install chromium`으로 Chromium을 설치합니다.
 
-## 개발 문서
+<br />
+
+## 06. 개발 문서
 
 | 주제 | 문서 |
 | --- | --- |
@@ -124,3 +141,13 @@ Playwright 테스트를 처음 실행할 때는 `npx playwright install chromium
 | 관리자 검토와 안전 | [관리자 공유·재검토](docs/admin-escalation.md) · [개인정보 및 안전 UI](docs/privacy-safety-ui.md) |
 | API와 배포 | [API 계약 점검](docs/api-contract-audit.md) · [배포 가이드](docs/deployment.md) |
 | 디자인 | [디자인 시스템](DESIGN.md) · [공통 UI 적용 및 검증](docs/ui-style-improvements.md) |
+
+---
+
+<div align="center">
+
+**2026 · TEACHER HUB**
+
+*학부모의 마음이 잘 전해지고, 선생님의 하루가 조금 더 편안해지기를.*
+
+</div>
