@@ -50,7 +50,7 @@
 | :---: | :---: |
 | [![학부모가 대화 내역과 추가 문의 버튼을 확인하는 화면](docs/issue-91-density/screenshots/parent-detail-after.png)](docs/issue-91-density/screenshots/parent-detail-after.png) | [![교사가 문의 목록, 위험 안내, 처리 상태를 확인하는 화면](docs/issue-91-density/screenshots/teacher-list-after.png)](docs/issue-91-density/screenshots/teacher-list-after.png) |
 
-로컬 Mock 데이터로 촬영한 화면입니다. 관리자 화면과 위험 분석 흐름은 [발표 자료](docs/readme/teacherhub-presentation.pdf)에서 볼 수 있습니다.
+관리자 화면과 위험 분석 흐름은 [발표 자료](docs/readme/teacherhub-presentation.pdf)에서 볼 수 있습니다.
 
 ## 프론트엔드 구조
 
